@@ -116,7 +116,7 @@ export default function App() {
               exit={{ opacity: 0, y: -10, scale: 0.95 }}
               style={{
                 position: 'absolute', top: 'calc(100% + 10px)', right: 0, width: 280,
-                background: 'var(--clr-off-white)', borderRadius: 12px, overflow: 'hidden',
+                background: 'var(--clr-off-white)', borderRadius: '12px', overflow: 'hidden',
                 boxShadow: '0 10px 40px rgba(0,0,0,0.4)', color: 'var(--clr-charcoal)'
               }}
             >
